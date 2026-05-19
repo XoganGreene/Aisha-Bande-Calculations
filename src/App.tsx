@@ -264,7 +264,7 @@ export default function App() {
             <div className="relative z-10 flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-12">
               <div className="w-48 h-48 sm:w-64 sm:h-64 shrink-0 rounded-full bg-[#1E1E2F] border-2 border-white/20 overflow-hidden shadow-xl">
                  <img 
-                    src="/Aisha-Bande.jpeg?q=80&w=800&auto=format&fit=crop" 
+                    src={`${import.meta.env.BASE_URL}Aisha-Bande.jpeg`} 
                     alt="Aisha Bande"
                     className="w-full h-full object-cover hover:mix-blend-normal transition-all duration-500"
                  />
