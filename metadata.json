@@ -1,0 +1,6 @@
+{
+  "name": "ABC STEM Education",
+  "description": "Aisha Bande Calculations - Online STEM tutoring for Chemistry, Mathematics, and Physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
